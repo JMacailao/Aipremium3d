@@ -85,7 +85,7 @@ export const PoolTable: React.FC<{p: V3; ry?: number; balls?: BallS[]; felt?: st
   const wood = col('#6b3a1e'), woodD = col('#4a2412'), felt = toon('feltM', {map: feltTex()});
   return (<group position={p} rotation={[0, ry, 0]}>
     <mesh geometry={G.plane} material={felt} position={[0, TH, 0]} rotation={[-Math.PI / 2, 0, 0]} scale={[TW, TD, 1]} receiveShadow />
-    <Box p={[0, TH - 0.06, 0]} s={[TW + 0.04, 0.12, TD + 0.04]} m={woodD} shadow />
+    <Box p={[0, TH - 0.075, 0]} s={[TW + 0.04, 0.12, TD + 0.04]} m={woodD} shadow />
     {/* cushions + rails */}
     {[-1, 1].map((s) => <Box key={'z' + s} p={[0, TH + 0.02, s * (TD / 2 + 0.055)]} s={[TW + 0.2, 0.05, 0.11]} m={wood} shadow />)}
     {[-1, 1].map((s) => <Box key={'x' + s} p={[s * (TW / 2 + 0.055), TH + 0.02, 0]} s={[0.11, 0.05, TD]} m={wood} shadow />)}
@@ -94,7 +94,7 @@ export const PoolTable: React.FC<{p: V3; ry?: number; balls?: BallS[]; felt?: st
     {/* diamonds */}
     {[-0.6, -0.4, -0.2, 0.2, 0.4, 0.6].map((u) => [-1, 1].map((s) => <mesh key={u + ':' + s} geometry={G.circ} material={col('#f4ead6')} position={[u * TW, TH + 0.046, s * (TD / 2 + 0.07)]} rotation={[-Math.PI / 2, 0, 0]} scale={[0.016, 0.016, 1]} />))}
     {/* pockets */}
-    {POCKETS.map(([x, z], i) => <mesh key={i} geometry={G.circ} material={col('#141018')} position={[x, TH + 0.004, z]} rotation={[-Math.PI / 2, 0, 0]} scale={[0.085, 0.085, 1]} />)}
+    {POCKETS.map(([x, z], i) => <mesh key={i} geometry={G.circ} material={col('#141018')} position={[x, TH + 0.008, z]} rotation={[-Math.PI / 2, 0, 0]} scale={[0.085, 0.085, 1]} />)}
     {/* legs */}
     {[[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([sx, sz], i) => <Cyl key={i} p={[sx * (TW / 2 - 0.08), (TH - 0.12) / 2, sz * (TD / 2 - 0.08)]} r={0.05} h={TH - 0.12} m={woodD} />)}
     {/* balls */}
@@ -121,7 +121,7 @@ export const Crates: React.FC<{p: V3; n?: number; ry?: number}> = ({p, n = 1, ry
   const m = toon('crateM', {map: crateTex()});
   return (<group position={p} rotation={[0, ry, 0]}>{Array.from({length: n}, (_, i) => <group key={i} position={[0, i * CRATE_H, 0]} rotation={[0, (i % 2) * 0.12, 0]}>
     <Box p={[0, CRATE_H / 2, 0]} s={[0.36, CRATE_H, 0.27]} m={m} shadow />
-    {[-0.09, 0, 0.09].map((x) => [-0.06, 0.06].map((z) => <Cyl key={x + ':' + z} p={[x, CRATE_H + 0.002, z]} r={0.022} h={0.01} m={col('#5a2a22')} />))}
+    {[-0.09, 0, 0.09].map((x) => [-0.06, 0.06].map((z) => <Cyl key={x + ':' + z} p={[x, CRATE_H + 0.006, z]} r={0.022} h={0.01} m={col('#5a2a22')} />))}
   </group>)}</group>);
 };
 export const PendantLamp: React.FC<{p: V3; on?: number; c?: string}> = ({p, on = 1, c = '#2f6f73'}) => (<group position={p}>
@@ -161,7 +161,7 @@ export const Hall: React.FC<{p: V3; night: number; brick?: boolean; win?: string
   const H = HALL;
   return (<group position={p}>
     <mesh geometry={G.plane} material={floor} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} scale={[H.x * 2, H.z * 2, 1]} receiveShadow />
-    <mesh geometry={G.plane} material={col('#2a2430')} rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.01, 0]} scale={[60, 60, 1]} />
+    <mesh geometry={G.plane} material={col('#2a2430')} rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.04, 0]} scale={[60, 60, 1]} />
     {/* back wall with a window */}
     <Box p={[-1.8, H.h / 2, -H.z]} s={[2.8, H.h, 0.1]} m={wallM} /><Box p={[1.8, H.h / 2, -H.z]} s={[2.8, H.h, 0.1]} m={wallM} />
     <Box p={[0, 0.5, -H.z]} s={[0.8, 1.0, 0.1]} m={wallM} /><Box p={[0, 2.1, -H.z]} s={[0.8, 0.6, 0.1]} m={wallM} />
@@ -177,7 +177,7 @@ export const Hall: React.FC<{p: V3; night: number; brick?: boolean; win?: string
 /** 1999 arena: dark floor, a raised spotlight pool, banner behind, audience in front (from the salt kit) */
 export const Arena: React.FC<{p: V3; f: number; banner: THREE.Texture}> = ({p, f, banner}) => (<group position={p}>
   <mesh geometry={G.plane} material={col('#141a2c')} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} scale={[40, 40, 1]} receiveShadow />
-  <mesh geometry={G.circ} material={col('#2c3a5a')} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.004, 0]} scale={[4.2, 3.2, 1]} receiveShadow />
+  <mesh geometry={G.circ} material={col('#2c3a5a')} rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.012, 0]} scale={[4.2, 3.2, 1]} receiveShadow />
   <mesh geometry={G.plane} material={basic('arenaB' + banner.uuid, {map: banner, toneMapped: false})} position={[0, 2.0, -3.0]} scale={[5.4, 1.9, 1]} />
   <Box p={[0, 2.0, -3.05]} s={[5.8, 2.3, 0.06]} m={col('#0c1020')} />
   <Box p={[0, 3.2, 0]} s={[1.9, 0.08, 1.2]} m={col('#26242c')} />

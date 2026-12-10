@@ -71,7 +71,7 @@ def place(name, t, peak=None, rms=None, sl=None, fade_in=0.005, fade_out=0.05, l
 
 ACC, AMB = 11, 6
 # per-cue trims (dB) from the measured level against the voice (target: accents 7-14 dB under, beds 20-28 under)
-TRIM = {}
+TRIM = {'morning rooster': 5, 'lamp on shine': 5, 'cut to mountain': 6, 'doubters laugh': 4, 'pour (build)': 5, 'eight hours': 5, 'diagram card': 4, 'village lights up': 3, 'X 1': 2, 'Obama hit': -4, 'mountain wind': -3, 'cut to yard': 8}
 random.seed(11)
 have = lambda n: os.path.exists(A + n)
 night = [('hook', 'gasera'), ('gasera', 'walk'), ('aisa', 'doubt'), ('light', 'doubted'), ('doubted', 'apec'), ('end', None)]

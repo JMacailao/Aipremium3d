@@ -293,7 +293,7 @@
   "tag": "mountain wind",
   "len": 4.18,
   "peak_db": null,
-  "rms_db": -38
+  "rms_db": -41
  },
  {
   "t": 52.94,
@@ -308,7 +308,7 @@
   "sound": "rooster-crowing.mp3",
   "tag": "morning rooster",
   "len": 4.76,
-  "peak_db": -16,
+  "peak_db": -11,
   "rms_db": null
  },
  {
@@ -316,7 +316,7 @@
   "sound": "sparkle.mp3",
   "tag": "lamp on shine",
   "len": 1.6,
-  "peak_db": -14,
+  "peak_db": -9,
   "rms_db": null
  },
  {
@@ -324,7 +324,7 @@
   "sound": "whoosh.mp3",
   "tag": "cut to mountain",
   "len": 3.16,
-  "peak_db": -13,
+  "peak_db": -7,
   "rms_db": null
  },
  {
@@ -341,7 +341,7 @@
   "tag": "doubters laugh",
   "len": 2.4,
   "peak_db": null,
-  "rms_db": -32
+  "rms_db": -28
  },
  {
   "t": 34.67,
@@ -349,14 +349,14 @@
   "tag": "pour (build)",
   "len": 1.2,
   "peak_db": null,
-  "rms_db": -30
+  "rms_db": -25
  },
  {
   "t": 37.72,
   "sound": "sparkle.mp3",
   "tag": "eight hours",
   "len": 1.4,
-  "peak_db": -13,
+  "peak_db": -8,
   "rms_db": null
  },
  {
@@ -364,7 +364,7 @@
   "sound": "pop.mp3",
   "tag": "diagram card",
   "len": 0.58,
-  "peak_db": -10,
+  "peak_db": -6,
   "rms_db": null
  },
  {
@@ -372,7 +372,7 @@
   "sound": "pop.mp3",
   "tag": "X 1",
   "len": 0.5,
-  "peak_db": -9,
+  "peak_db": -7,
   "rms_db": null
  },
  {
@@ -396,7 +396,7 @@
   "sound": "whoosh.mp3",
   "tag": "cut to yard",
   "len": 3.16,
-  "peak_db": -15,
+  "peak_db": -7,
   "rms_db": null
  },
  {
@@ -404,7 +404,7 @@
   "sound": "impact-bass-1.mp3",
   "tag": "Obama hit",
   "len": 0.78,
-  "peak_db": -8,
+  "peak_db": -12,
   "rms_db": null
  },
  {
@@ -412,7 +412,7 @@
   "sound": "sparkle.mp3",
   "tag": "village lights up",
   "len": 2.0,
-  "peak_db": -13,
+  "peak_db": -10,
   "rms_db": null
  }
 ]

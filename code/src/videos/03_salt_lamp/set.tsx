@@ -7,7 +7,7 @@ import {SaltLamp, Glass, SaltJar, Stream, Phone, WorkTable, WallCard, KeroseneBo
   lampInlet, ideaTex, howTex, noTex, clockTex} from '../../engine/kits/salt/salt';
 import {charPts} from '../../engine/camera/camera';
 import {X0, XS, TBL, TH, LAMP, JAR, PHONE, PORT, DULANG, GASERA, CLOCK, DIAG, NOCARD, IDEA, BENCH, YLAMP, CH_A, CH_1, CH_2, type Stage} from './stage';
-export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_salt_lamp/voice.wav', bed: null};   // set to '03_salt_lamp/voice.wav' / '03_salt_lamp/sfx.wav' after you make them (references/09)
+export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_salt_lamp/voice.wav', bed: '03_salt_lamp/sfx.wav'};   // set to '03_salt_lamp/voice.wav' / '03_salt_lamp/sfx.wav' after you make them (references/09)
 export const useSetData = () => null;
 type P = {d: unknown; f: number; st: Stage; cam: THREE.Vector3; vel: (THREE.Vector3 | null)[]; tod: Tod};
 

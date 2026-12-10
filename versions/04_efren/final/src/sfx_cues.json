@@ -1,0 +1,290 @@
+[
+ {
+  "t": 0.2,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.01,
+  "peak_db": -26.819759551312828,
+  "rms_db": null
+ },
+ {
+  "t": 1.32,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.95,
+  "peak_db": -27.66742452160205,
+  "rms_db": null
+ },
+ {
+  "t": 2.96,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.99,
+  "peak_db": -24.174186987472808,
+  "rms_db": null
+ },
+ {
+  "t": 4.19,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.03,
+  "peak_db": -27.136677353573155,
+  "rms_db": null
+ },
+ {
+  "t": 9.08,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.96,
+  "peak_db": -23.855399756107904,
+  "rms_db": null
+ },
+ {
+  "t": 10.23,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.97,
+  "peak_db": -26.450750213502324,
+  "rms_db": null
+ },
+ {
+  "t": 11.92,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.99,
+  "peak_db": -23.599746243194005,
+  "rms_db": null
+ },
+ {
+  "t": 16.5,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 1.0,
+  "peak_db": -25.470231121447924,
+  "rms_db": null
+ },
+ {
+  "t": 17.57,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.99,
+  "peak_db": -23.327058180500458,
+  "rms_db": null
+ },
+ {
+  "t": 18.81,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.95,
+  "peak_db": -23.45564855292657,
+  "rms_db": null
+ },
+ {
+  "t": 52.9,
+  "sound": "crickets.mp3",
+  "tag": "crickets",
+  "len": 0.99,
+  "peak_db": -25.45813812333624,
+  "rms_db": null
+ },
+ {
+  "t": 49.52,
+  "sound": "cheer.mp3",
+  "tag": "world crowd cheers",
+  "len": 3.38,
+  "peak_db": null,
+  "rms_db": -24
+ },
+ {
+  "t": 54.36,
+  "sound": "applause.mp3",
+  "tag": "applause at the end",
+  "len": 2.18,
+  "peak_db": null,
+  "rms_db": -26
+ },
+ {
+  "t": 2.87,
+  "sound": "ball-hit.mp3",
+  "tag": "hook hit",
+  "len": 1.91,
+  "peak_db": -5,
+  "rms_db": null
+ },
+ {
+  "t": 3.42,
+  "sound": "ball-pocket.mp3",
+  "tag": "hook pocket",
+  "len": 3.17,
+  "peak_db": -3,
+  "rms_db": null
+ },
+ {
+  "t": 13.75,
+  "sound": "ball-hit.mp3",
+  "tag": "practice hit",
+  "len": 1.82,
+  "peak_db": -7,
+  "rms_db": null
+ },
+ {
+  "t": 14.35,
+  "sound": "ball-pocket.mp3",
+  "tag": "practice pocket",
+  "len": 3.02,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 32.49,
+  "sound": "ball-hit.mp3",
+  "tag": "win 1 hit",
+  "len": 1.91,
+  "peak_db": -5,
+  "rms_db": null
+ },
+ {
+  "t": 32.99,
+  "sound": "ball-pocket.mp3",
+  "tag": "win 1 pocket",
+  "len": 3.17,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 33.34,
+  "sound": "ball-hit.mp3",
+  "tag": "win 2 hit",
+  "len": 1.84,
+  "peak_db": -3,
+  "rms_db": null
+ },
+ {
+  "t": 33.89,
+  "sound": "ball-pocket.mp3",
+  "tag": "win 2 pocket",
+  "len": 3.05,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 35.68,
+  "sound": "ball-pocket.mp3",
+  "tag": "win 3 pocket",
+  "len": 3.17,
+  "peak_db": -2,
+  "rms_db": null
+ },
+ {
+  "t": 43.98,
+  "sound": "ball-hit.mp3",
+  "tag": "magic curve hit",
+  "len": 1.99,
+  "peak_db": -5,
+  "rms_db": null
+ },
+ {
+  "t": 44.93,
+  "sound": "ball-pocket.mp3",
+  "tag": "magic curve pocket",
+  "len": 3.3,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 49.07,
+  "sound": "ball-hit.mp3",
+  "tag": "final ball hit",
+  "len": 1.91,
+  "peak_db": -7,
+  "rms_db": null
+ },
+ {
+  "t": 49.52,
+  "sound": "ball-pocket.mp3",
+  "tag": "final ball pocket",
+  "len": 3.17,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 15.84,
+  "sound": "crowd-laughing.mp3",
+  "tag": "regulars chuckle",
+  "len": 1.8,
+  "peak_db": null,
+  "rms_db": -28
+ },
+ {
+  "t": 18.2,
+  "sound": "crowd-laughing.mp3",
+  "tag": "doubters laugh",
+  "len": 2.4,
+  "peak_db": null,
+  "rms_db": -29
+ },
+ {
+  "t": 20.78,
+  "sound": "whoosh.mp3",
+  "tag": "cut to Houston",
+  "len": 3.16,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 31.22,
+  "sound": "pop.mp3",
+  "tag": "name on the board",
+  "len": 0.55,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 35.78,
+  "sound": "sparkle.mp3",
+  "tag": "champion shine",
+  "len": 1.6,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 40.66,
+  "sound": "impact-bass-1.mp3",
+  "tag": "real name",
+  "len": 0.78,
+  "peak_db": -11,
+  "rms_db": null
+ },
+ {
+  "t": 43.04,
+  "sound": "sparkle.mp3",
+  "tag": "The Magician",
+  "len": 1.8,
+  "peak_db": -10,
+  "rms_db": null
+ },
+ {
+  "t": 45.74,
+  "sound": "whoosh.mp3",
+  "tag": "cut to 1999",
+  "len": 3.16,
+  "peak_db": -4,
+  "rms_db": null
+ },
+ {
+  "t": 49.87,
+  "sound": "pop.mp3",
+  "tag": "trophy up",
+  "len": 0.64,
+  "peak_db": -6,
+  "rms_db": null
+ },
+ {
+  "t": 54.36,
+  "sound": "sparkle.mp3",
+  "tag": "looked up to",
+  "len": 2.0,
+  "peak_db": -8,
+  "rms_db": null
+ }
+]

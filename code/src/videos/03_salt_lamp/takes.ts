@@ -55,7 +55,7 @@ export const TAKES: Take[] = [
     K(R.doubted, ['mang', 'lolo', 'aling', 'prop:yardlamp'], 'MS', 0, 10, 40, {push: 1.06})]},
   {name: 'apec', why: 'cut: the stage in Manila, wide; travel in to Aisa on "Obama", widen on "Jack Ma"', keys: [
     K(R.apec, 'prop:stage', 'WS', 0, 10, 40),
-    K(T('apec', 'entablado'), ['aisa', 'suit1', 'suit2'], 'FS', 0, 8, 40, {move: 'dolly', dur: 1.0}),
+    K(T('apec', '2015'), ['aisa', 'suit1', 'suit2'], 'FS', 0, 8, 40, {move: 'dolly', dur: 1.6}),
     K(T('apec', 'obama'), ['aisa', 'suit1'], 'MS', -20, 6, 38, {move: 'arc', dur: 0.8}),
     K(T('apec', 'jack'), ['aisa', 'suit1', 'suit2'], 'MS', 0, 6, 40, {move: 'arc', dur: 0.7, push: 1.04})]},
   {name: 'end', why: 'cut: night barrio; Aisa, apo and bata by the lamp, pull back to the whole glowing village on "ngayon"', keys: [

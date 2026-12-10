@@ -29,10 +29,10 @@ export function LIGHT(f: number, _rt: number): StoryLight {
   const L = st.lamp, E = st.led;
   const pts: {p: [number, number, number]; col: string; I: number; d: number}[] = [{p: [0.2, 1.9, 1.6], col: '#9aa8d8', I: 0.9, d: 8}];
   if (L > 0.02) pts.push({p: [GASERA[0], GASERA[1] + 0.3, GASERA[2] + 0.15], col: '#ffae52', I: 9 * L, d: 7});
-  if (E > 0.02) pts.push({p: [LAMP[0], LAMP[1] + 0.45, LAMP[2] + 0.35], col: '#eef6ff', I: 4.5 * E, d: 7});
+  if (E > 0.02) pts.push({p: [LAMP[0], LAMP[1] + 0.9, LAMP[2] + 0.6], col: '#eef6ff', I: 3.0 * E, d: 7});
   const warm = L > 0.02 && E < 0.5;
   return {bg: '#0d1330', amb: mix('#4a5088', '#8a94c0', E), ambI: lin(0.45, 0.5, E), skyFill: mix('#3a4a80', '#a8b8e0', E), groundFill: '#3a2a20', hemiI: lin(0.5, 0.9, E),
-    sun: '#9fb0ff', sunI: 0.5, sunOff: [-1.5, 5, -9], tint: E > 0.5 ? '#eef2fa' : warm ? '#f6d6ae' : '#b8c0e0', shadows: false, points: pts};
+    sun: '#9fb0ff', sunI: 0.5, sunOff: [-1.5, 5, -9], tint: E > 0.5 ? '#dfe6f2' : warm ? '#f6d6ae' : '#b8c0e0', shadows: false, points: pts};
 }
 /** Pinoy look: each character's own skin tone (references/08). */
 export const SKIN = 'look';

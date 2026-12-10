@@ -120,11 +120,11 @@ const terraceTex = () => once('terr', () => { const [c, g] = cv(256, 64); g.fill
 export const SALT = {w: 0.2, d: 0.14, tank: 0.16, neck: 0.04, head: 0.12};
 export const SaltLamp: React.FC<{p: V3; water: number; on: number; ry?: number; k?: number; f?: number}> = ({p, water, on, ry = 0, k = 1, f = 0}) => {
   if (k <= 0.01) return null;
-  const S = SALT, body = col('#f4f1ea'), trim = col('#2f6f73'), lvl = Math.max(0.001, Math.min(1, water)) * (S.tank - 0.03);
+  const S = SALT, body = col('#dcd8d0'), trim = col('#2f6f73'), lvl = Math.max(0.001, Math.min(1, water)) * (S.tank - 0.03);
   const fl = 1 + 0.03 * Math.sin(f * 0.5);
-  const ledCol = new THREE.Color('#7f8a92').lerp(new THREE.Color('#ffffff'), on).getHexString();
-  const led = basic('led' + ledCol, {color: '#' + ledCol, toneMapped: on < 0.5});
-  const glass = mat('sglass', () => lookToon({color: '#d8eef6', transparent: true, opacity: 0.4, side: THREE.DoubleSide}));
+  const ledCol = new THREE.Color('#7f8a92').lerp(new THREE.Color('#e4eef4'), on).getHexString();
+  const led = basic('led' + ledCol, {color: '#' + ledCol, toneMapped: true});
+  const glass = mat('sglass', () => lookToon({color: '#9fcfe0', transparent: true, opacity: 0.35, side: THREE.DoubleSide}));
   const wat = mat('swater', () => lookToon({color: '#5fb0de', transparent: true, opacity: 0.85}));
   const yH = S.tank + S.neck;
   return (<group position={p} rotation={[0, ry, 0]} scale={[k, k, k]}>

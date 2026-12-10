@@ -1,0 +1,4 @@
+node_modules/
+code/out/
+out/
+versions/*.mp4

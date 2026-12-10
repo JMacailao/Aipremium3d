@@ -1,0 +1,13 @@
+[hook@0.0] Tumayo siya sa mga kahon ng softdrinks… para lang maabot ang mesa ng bilyar.
+[lucky@4.0] Bata pa lang si Efren, dinala na siya sa Maynila, sa bilyaran ng tiyuhin niya.
+[sleep@8.0] Siya ang naglilinis. Doon din siya natutulog… sa ibabaw ng mesa.
+[practice@12.0] Paggising niya, tira agad. Kaya tinawag siyang "Bata."
+[doubt@16.0] Sabi ng iba: "Ang liit mo pa." "Bata ka lang." "Hindi ka mananalo diyan."
+[houston@21.5] Noong 1985, pumunta siya sa Amerika. Walang nakakakilala sa mukha niya.
+[alias@26.0] Kaya pumasok siya sa torneo sa Houston gamit ang ibang pangalan: Cesar Morales.
+[win@31.0] Isang laro. Isang panalo. Hanggang sa… siya ang kampeon.
+[reveal@36.0] Pero hindi nagtagal, nabunyag din: hindi si Cesar Morales 'yon. Si Efren Reyes.
+[magic@41.0] Tinawag nila siyang "The Magician." Ang bola niya, parang may mata.
+[world@46.0] Noong 1999, nanalo siya ng world championship… habang nanonood ang buong mundo.
+[end@51.0] Ang batang tumatayo sa kahon? [up@53.5] Ngayon, siya na ang tinitingala.
+[END@56.0]

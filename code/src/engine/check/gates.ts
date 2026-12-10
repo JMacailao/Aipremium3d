@@ -44,7 +44,8 @@ for (let fr = 0; fr < TOTAL; fr++) {
 for (const i of check(2, 0, TOTAL)) out.push({kind: i.kind, key: i.key, f: i.f, msg: i.msg});
 
 // ---- report ----
-const waived = (g: G) => GATE_WAIVERS.some((w) => w.key === g.key && w.kind === g.kind);
+/** a waiver key ending in '*' covers every camera key that starts with it (e.g. 'hook*' = hook0, hook1~, ...) */
+const waived = (g: G) => GATE_WAIVERS.some((w) => (w.key.endsWith('*') ? g.key.startsWith(w.key.slice(0, -1)) : w.key === g.key) && w.kind === g.kind);
 const groups = new Map<string, G[]>();
 for (const g of out) { const k = `${g.kind} ${g.key}`; if (!groups.has(k)) groups.set(k, []); groups.get(k)!.push(g); }
 let hard = 0, soft = 0, wv = 0;

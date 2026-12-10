@@ -41,7 +41,8 @@ const LIMB_INK = 0.0105;                // limb/hand/foot outline (was 9 mm)
 export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngwoman' | 'shopper' | 'shopper2' | 'kid' | 'magee' | 'preacher' | 'rancher' | 'cop'
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'   // + 7 added for the free kit (20 total)
   | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
-  | 'aisa' | 'raphael' | 'apo' | 'bata' | 'suit1' | 'suit2';                       // SALt lamp short: inventor, brother, Kalinga elder, kid, 2 panelists (seen from behind)
+  | 'aisa' | 'raphael' | 'apo' | 'bata' | 'suit1' | 'suit2'
+  | 'efren' | 'efrenkid' | 'tiyo';                                                // pool short: the champion, the kid, the uncle                       // SALt lamp short: inventor, brother, Kalinga elder, kid, 2 panelists (seen from behind)
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri';
@@ -89,6 +90,10 @@ export const LOOKS: Record<Who, Look> = {
   bata: {skin: '#9a6640', hair: '#1e1612', hairStyle: 'kid', outfit: 'kid', main: '#f2b234', second: '#3d4a66', accent: '#b2391f', scale: 0.66, headK: 1.12, shoe: '#3a2620'},
   suit1: {skin: '#7a4e32', hair: '#2a2024', hairStyle: 'slick', outfit: 'suit', main: '#2b2a33', second: '#f8f4ea', accent: '#2a5f9a', pants: '#24232a', shoe: '#16161c'},
   suit2: {skin: '#f0d8c2', hair: '#1e1612', hairStyle: 'slick', outfit: 'suit', main: '#3d4a66', second: '#f8f4ea', accent: '#b2391f', pants: '#2c3449', scale: 0.95, shoe: '#16161c'},
+  // ---- pool short ----
+  efren: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'part', outfit: 'vest', main: '#2c3449', second: '#f4f1ea', accent: '#b2391f', pants: '#24232a', scale: 0.95, shoe: '#16161c'},
+  efrenkid: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'kid', outfit: 'kid', main: '#f4f1ea', second: '#3d4a66', accent: '#c8432a', scale: 0.64, headK: 1.12, shoe: '#3a2620'},
+  tiyo: {skin: '#9a6640', hair: '#2a2024', hairStyle: 'part', outfit: 'vest', main: '#d8c8a0', second: '#d8c8a0', accent: '#d8c8a0', pants: '#4a3a2c', noTie: true, mustache: true, wide: 1.1, shoe: '#3a2620'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -129,6 +134,9 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   bata:       {w: 1.02, h: 0.97, jaw: 0.02, sq: 2.0, sk: -0.03, lean: 0.0, tilt: 0.0},
   suit1:      {w: 1.0, h: 0.98, jaw: 0.04, sq: 2.1, sk: 0.0, lean: 0.0, tilt: 0.0},
   suit2:      {w: 1.02, h: 0.96, jaw: 0.08, sq: 2.2, sk: 0.0, lean: 0.0, tilt: 0.0},
+  efren:      {w: 1.0, h: 0.98, jaw: 0.02, sq: 2.1, sk: 0.01, lean: 0.0, tilt: 0.0},
+  efrenkid:   {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.0},
+  tiyo:       {w: 1.04, h: 0.97, jaw: 0.1, sq: 2.3, sk: 0.02, lean: 0.01, tilt: 0.0},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */

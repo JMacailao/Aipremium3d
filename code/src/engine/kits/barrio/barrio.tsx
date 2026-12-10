@@ -202,16 +202,16 @@ export const Ground: React.FC<{at: V3; size?: number}> = ({at, size = 120}) => (
 /** grass patch (flat) */
 export const Grass: React.FC<{p: V3; w: number; d: number}> = ({p, w, d}) => <mesh geometry={G.plane} material={tm('grass', P.grass, w / 2, d / 2)} rotation={[-Math.PI / 2, 0, 0]} position={[p[0], 0.004, p[2]]} scale={[w, d, 1]} receiveShadow />;
 /** bahay kubo on stilts: platform 0.9 m, room 2.4 x 2.0, pyramid nipa roof, front window + ladder. lit = warm window at night */
-export const StiltHut: React.FC<{p: V3; ry?: number; lit?: number}> = ({p, ry = 0, lit = 0}) => {
+export const StiltHut: React.FC<{p: V3; ry?: number; lit?: number; litCol?: string; glowCol?: string}> = ({p, ry = 0, lit = 0, litCol = '#ffb85a', glowCol}) => {
   const wood = col(C.wood), base = 0.9, W = 2.4, D = 2.0, H = 1.6;
   return (<group position={p} rotation={[0, ry, 0]}>
     {[-1, 0, 1].map((i) => [-1, 1].map((s) => <Cyl key={i + ':' + s} p={[i * (W / 2 - 0.1), base / 2, s * (D / 2 - 0.1)]} r={0.06} h={base} m={wood} />))}
     <Box p={[0, base, 0]} s={[W + 0.3, 0.1, D + 0.3]} m={tm('bfx', P.bambooFloor, 2, 2)} />
     <Box p={[0, base + H / 2, 0]} s={[W, H, D]} m={tm('bwx', P.bambooWall, 2.4, 1.6)} shadow />
     <mesh position={[0, base + H + 0.75, 0]} rotation={[0, Math.PI / 4, 0]} material={tm('nipax', P.nipa, 4, 2)} castShadow><coneGeometry args={[2.25, 1.5, 4, 1]} /></mesh>
-    <mesh geometry={G.plane} material={basic('hutwin' + lit.toFixed(2), {color: new THREE.Color('#2a1c18').lerp(new THREE.Color('#ffb85a'), lit), toneMapped: false})} position={[0.5, base + H * 0.55, D / 2 + 0.011]} scale={[0.6, 0.5, 1]} />
+    <mesh geometry={G.plane} material={basic('hutwin' + litCol + lit.toFixed(2), {color: new THREE.Color('#2a1c18').lerp(new THREE.Color(litCol), lit), toneMapped: false})} position={[0.5, base + H * 0.55, D / 2 + 0.011]} scale={[0.6, 0.5, 1]} />
     <mesh geometry={G.plane} material={col('#3a2418')} position={[-0.55, base + 0.62, D / 2 + 0.011]} scale={[0.55, 1.1, 1]} />
-    {lit > 0.05 && <Glow p={[0.5, base + H * 0.55, D / 2 + 0.2]} s={1.6} op={lit * 0.7} />}
+    {lit > 0.05 && <Glow p={[0.5, base + H * 0.55, D / 2 + 0.2]} s={1.6} op={lit * 0.7} col={glowCol} />}
     {/* ladder */}
     <Pole a={[-0.8, 0, D / 2 + 0.7]} b={[-0.8, base, D / 2 + 0.12]} r={0.03} m={wood} /><Pole a={[-0.3, 0, D / 2 + 0.7]} b={[-0.3, base, D / 2 + 0.12]} r={0.03} m={wood} />
     {[0.2, 0.45, 0.7].map((y) => <Pole key={y} a={[-0.8, y, D / 2 + 0.7 - y * 0.64]} b={[-0.3, y, D / 2 + 0.7 - y * 0.64]} r={0.022} m={wood} />)}

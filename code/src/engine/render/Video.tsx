@@ -1,7 +1,7 @@
 // BASIC render composition for the free kit: simple light rig + characters + set + captions.
 // (The premium version adds ink outlines, grading, AO, bloom, depth of field — not included.)
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig, Audio, staticFile} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig, Audio, staticFile, getInputProps} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
@@ -72,7 +72,7 @@ export const Video: React.FC = () => {
       </ThreeCanvas>
       {fl > 0 && <AbsoluteFill style={{backgroundColor: '#fff', opacity: fl}} />}
       {OVERLAY && <OVERLAY f={fr} width={width} height={height} />}
-      <Caption f={fr} width={width} height={height} />
+      {!(getInputProps() as {noCaps?: boolean}).noCaps && <Caption f={fr} width={width} height={height} />}   {/* --props='{"noCaps":true}' = clean frames (thumbnails) */}
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,12 @@
+[hook] Dalawampu't apat na taong gulang lang siya… at animnapung sundalo lang ang kasama niya.
+[general] Si Gregorio del Pilar, isa sa pinakabatang heneral ng rebolusyon.
+[chase] Noong 1899, hinahabol ng mga Amerikano si Heneral Aguinaldo sa kabundukan ng Ilocos.
+[order] Isang utos lang: harangan ang daan sa Pasong Tirad.
+[doubt] Sabi ng kalaban: "Bata pa 'yan." "Ilang minuto lang 'yan." "Kulang na kulang sila."
+[wall] Pero gumawa sila ng harang na bato sa makitid na daan.
+[fight] Isang putok. Isa pa. Isa pa. Hindi sila umatras.
+[flank] Hanggang may nakahanap ng ibang daan… paakyat sa likod nila.
+[fall] Doon bumagsak ang batang heneral.
+[escape] Pero sa oras na binili nila… nakalayo na si Aguinaldo.
+[honor] Ngayon, ipinangalan sa kanya ang bayan sa paanan ng bundok… at ang kampo ng Philippine Military Academy.
+[end] Ang heneral na sabi nila'y bata pa? Hindi siya umatras.

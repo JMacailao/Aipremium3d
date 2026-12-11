@@ -42,7 +42,8 @@ export type Who = 'goldman' | 'woman' | 'man' | 'grandma' | 'youngman' | 'youngw
   | 'nurse' | 'teacher' | 'banker' | 'oldman' | 'paperboy' | 'mechanic' | 'baker'   // + 7 added for the free kit (20 total)
   | 'fe' | 'feold' | 'nanay' | 'lolo' | 'aling' | 'mang'                           // Philippine barrio cast (Fe del Mundo short)
   | 'aisa' | 'raphael' | 'apo' | 'bata' | 'suit1' | 'suit2'
-  | 'efren' | 'efrenkid' | 'tiyo';                                                // pool short: the champion, the kid, the uncle                       // SALt lamp short: inventor, brother, Kalinga elder, kid, 2 panelists (seen from behind)
+  | 'efren' | 'efrenkid' | 'tiyo'
+  | 'goyo' | 'kawal1' | 'kawal2' | 'aguinaldo' | 'amer1' | 'amer2';                  // Tirad Pass short: the young general, soldiers, the president, US soldiers                                                // pool short: the champion, the kid, the uncle                       // SALt lamp short: inventor, brother, Kalinga elder, kid, 2 panelists (seen from behind)
 export type View = 'front' | 'side' | 'back';
 type HairStyle = 'part' | 'bob' | 'bun' | 'slick' | 'kid' | 'wave';
 type HatKind = 'fedora' | 'cloche' | 'cap' | 'boater' | 'salakot' | 'buri';
@@ -94,6 +95,13 @@ export const LOOKS: Record<Who, Look> = {
   efren: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'part', outfit: 'vest', main: '#2c3449', second: '#f4f1ea', accent: '#b2391f', pants: '#24232a', scale: 0.95, shoe: '#16161c'},
   efrenkid: {skin: '#a8714a', hair: '#1e1612', hairStyle: 'kid', outfit: 'kid', main: '#f4f1ea', second: '#3d4a66', accent: '#c8432a', scale: 0.64, headK: 1.12, shoe: '#3a2620'},
   tiyo: {skin: '#9a6640', hair: '#2a2024', hairStyle: 'part', outfit: 'vest', main: '#d8c8a0', second: '#d8c8a0', accent: '#d8c8a0', pants: '#4a3a2c', noTie: true, mustache: true, wide: 1.1, shoe: '#3a2620'},
+  // ---- Tirad Pass short ----
+  goyo: {skin: '#b07a52', hair: '#1e1612', hairStyle: 'slick', outfit: 'suit', main: '#5a6e94', second: '#f4f1ea', accent: '#c8432a', pants: '#4a5a7a', shoe: '#2a1d1a'},
+  kawal1: {skin: '#9a6640', hair: '#1e1612', hairStyle: 'part', hat: 'buri', hatCol: '#e2c27a', hatBand: '#8a5a32', outfit: 'vest', main: '#c8d0dc', second: '#c8d0dc', accent: '#c8d0dc', pants: '#6a7a94', noTie: true, shoe: '#4a2418'},
+  kawal2: {skin: '#87573a', hair: '#1e1612', hairStyle: 'part', hat: 'buri', hatCol: '#d8b468', hatBand: '#c8432a', outfit: 'vest', main: '#d8d0c0', second: '#d8d0c0', accent: '#d8d0c0', pants: '#5a6a84', noTie: true, scale: 0.97, shoe: '#4a2418'},
+  aguinaldo: {skin: '#b07a52', hair: '#1e1612', hairStyle: 'slick', outfit: 'suit', main: '#2c3449', second: '#f4f1ea', accent: '#2c3449', pants: '#2c3449', scale: 0.96, shoe: '#16161c'},
+  amer1: {skin: '#f0d0b2', hair: '#7a4a2a', hairStyle: 'part', hat: 'fedora', hatCol: '#a8875a', hatBand: '#6b5240', outfit: 'vest', main: '#3d5a8a', second: '#3d5a8a', accent: '#3d5a8a', pants: '#b8a070', noTie: true, mustache: true, shoe: '#3a2620'},
+  amer2: {skin: '#f4dcc6', hair: '#c89a5a', hairStyle: 'part', hat: 'fedora', hatCol: '#9a7a50', hatBand: '#4a3a2c', outfit: 'vest', main: '#4a6a9a', second: '#4a6a9a', accent: '#4a6a9a', pants: '#a8905e', noTie: true, scale: 1.02, shoe: '#3a2620'},
 };
 
 // ---------- SHAPE language per character (see review_shape/SHAPE_GUIDE.md) ----------
@@ -137,6 +145,12 @@ export const SHAPES: Record<Who, Shape> = {   // FACES: all heads are balls now 
   efren:      {w: 1.0, h: 0.98, jaw: 0.02, sq: 2.1, sk: 0.01, lean: 0.0, tilt: 0.0},
   efrenkid:   {w: 1.02, h: 0.97, jaw: 0.0, sq: 2.0, sk: -0.02, lean: 0.0, tilt: 0.0},
   tiyo:       {w: 1.04, h: 0.97, jaw: 0.1, sq: 2.3, sk: 0.02, lean: 0.01, tilt: 0.0},
+  goyo:       {w: 0.99, h: 0.98, jaw: -0.02, sq: 2.05, sk: 0.01, lean: -0.01, tilt: 0.0},
+  kawal1:     {w: 1.02, h: 0.97, jaw: 0.06, sq: 2.15, sk: -0.02, lean: 0.01, tilt: 0.05},
+  kawal2:     {w: 1.03, h: 0.96, jaw: 0.1, sq: 2.25, sk: 0.02, lean: 0.0, tilt: -0.05},
+  aguinaldo:  {w: 1.0, h: 0.98, jaw: 0.02, sq: 2.1, sk: 0.0, lean: 0.0, tilt: 0.0},
+  amer1:      {w: 1.03, h: 0.97, jaw: 0.12, sq: 2.35, sk: 0.02, lean: 0.0, tilt: 0.08},
+  amer2:      {w: 1.0, h: 0.99, jaw: 0.05, sq: 2.2, sk: -0.02, lean: 0.0, tilt: -0.06},
 };
 type Pt = [number, number];
 /** filled brush stroke along a quadratic curve p0-c-p1 with width w0 -> wm (middle) -> w1 (pointed or blunt ends) */
